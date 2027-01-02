@@ -1,9 +1,9 @@
 {
  "version": 30,
- "build": 60,
+ "build": 61,
  "name": "30.2",
  "file": "MILEC-TV-30.2.apk",
- "sha256": "0eb54199c0bf27fcab3de95832bbdf58d32d59d092722a22c097a5a6d19cb594",
- "size": 5759869,
- "notes": "30.2 build 60 (test)"
+ "sha256": "80ab4c05c66be3d2c9493a32615a3d9a025c6d213ffcc95640d63a7446569e41",
+ "size": 5772157,
+ "notes": "30.2 build 61 (test)"
 }
